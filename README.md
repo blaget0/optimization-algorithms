@@ -1,0 +1,1 @@
+Includes implementations of algorithms from linear programming (simplex method, graphical method), graph theory (dijkstras algorithm, kruskals algorithm) and algorithms for solving the assignment problem (hungarian algorithm, branch and bound).
